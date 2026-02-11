@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>1.3.1_TC_Customer_Login_Success</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>efb974d4-0482-4893-83c6-ad465ec08e9b</testCaseGuid>
+</TestCaseEntity>

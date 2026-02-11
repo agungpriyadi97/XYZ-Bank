@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2.1.1_TC_AddCustomer_Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>41cf4f16-1e43-4d1d-a5bb-b52cfb550814</testCaseGuid>
+</TestCaseEntity>

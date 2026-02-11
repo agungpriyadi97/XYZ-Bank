@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2.1.4_TC_AddCustomer_Empty_PostCode</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9e7ff5eb-8cc1-4199-b053-90f1ec0d0209</testCaseGuid>
+</TestCaseEntity>

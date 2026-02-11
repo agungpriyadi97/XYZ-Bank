@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3.2.2_TC_Deposit_Zero_Amount</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>74ce6d67-5317-4f14-911c-099cc89792b8</testCaseGuid>
+</TestCaseEntity>

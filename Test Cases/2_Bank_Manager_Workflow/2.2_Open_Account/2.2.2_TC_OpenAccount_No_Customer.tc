@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2.2.2_TC_OpenAccount_No_Customer</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>afb86887-21be-45cd-b83c-6f2aba9bf769</testCaseGuid>
+</TestCaseEntity>

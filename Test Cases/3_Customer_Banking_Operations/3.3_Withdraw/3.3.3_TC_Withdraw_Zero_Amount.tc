@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3.3.3_TC_Withdraw_Zero_Amount</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>024404ad-25e2-4e0f-87c9-b5aefda01459</testCaseGuid>
+</TestCaseEntity>

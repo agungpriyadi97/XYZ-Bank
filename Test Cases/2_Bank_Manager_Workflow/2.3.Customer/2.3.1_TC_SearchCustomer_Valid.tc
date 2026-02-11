@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2.3.1_TC_SearchCustomer_Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e679a183-9e9b-4627-8400-457c9d1d2693</testCaseGuid>
+</TestCaseEntity>

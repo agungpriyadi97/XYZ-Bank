@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3.2.3_TC_Deposit_Negative_Amount</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>817c5fab-abe0-4225-9db6-aacba30410c8</testCaseGuid>
+</TestCaseEntity>

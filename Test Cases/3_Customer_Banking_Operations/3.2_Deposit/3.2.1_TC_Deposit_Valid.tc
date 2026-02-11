@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3.2.1_TC_Deposit_Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b237a3f8-cce4-4b88-8b93-6542f070dbbe</testCaseGuid>
+</TestCaseEntity>

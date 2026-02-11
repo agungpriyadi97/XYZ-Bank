@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2.2.1_TC_OpenAccount_Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>216fdf85-ed7c-4582-beef-d7b805c5222d</testCaseGuid>
+</TestCaseEntity>

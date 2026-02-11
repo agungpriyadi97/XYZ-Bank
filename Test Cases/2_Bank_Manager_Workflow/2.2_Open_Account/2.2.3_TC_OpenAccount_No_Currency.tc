@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2.2.3_TC_OpenAccount_No_Currency</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bbf9d45e-6b4b-47a4-afc3-14fc4d56c326</testCaseGuid>
+</TestCaseEntity>

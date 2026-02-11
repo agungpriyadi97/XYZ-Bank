@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2.3.1_TC_SearchCustomer_No_Data</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bd6c30f5-0137-4e7a-97a6-33ab16236668</testCaseGuid>
+</TestCaseEntity>

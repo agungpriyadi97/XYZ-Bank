@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3.3.1_TC_Withdraw_Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d21fe444-bf48-4e88-b938-f3db2ff95e3d</testCaseGuid>
+</TestCaseEntity>

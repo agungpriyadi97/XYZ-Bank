@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3.2.4_TC_Deposit_Non_Numeric</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9125a32c-971b-41d8-8f73-a6a16b3200be</testCaseGuid>
+</TestCaseEntity>

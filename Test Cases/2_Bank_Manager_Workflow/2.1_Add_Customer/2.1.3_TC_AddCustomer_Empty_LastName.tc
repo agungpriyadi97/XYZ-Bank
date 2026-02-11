@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2.1.3_TC_AddCustomer_Empty_LastName</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>375b2f8a-ee5e-492a-8c58-8cc789af92c6</testCaseGuid>
+</TestCaseEntity>
